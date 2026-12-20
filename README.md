@@ -12,7 +12,7 @@ Additional features include product ratings and reviews, multiple appearance the
 
 ## 🚀 Live Demo
 
-🌐 **[View Live Demo](https://mobiplaystore-syr.web.app/)**
+🌐 [**View Live Demo**](https://mobiplaystore-syr.web.app/)
 
 ---
 
