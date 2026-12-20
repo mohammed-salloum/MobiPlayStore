@@ -142,4 +142,4 @@ I'm continuously developing my technical skills and looking forward to contribut
 
 ## 📄 License
 
-This is a personal portfolio project. All rights reserved.
+This is a personal practical project. All rights reserved.
