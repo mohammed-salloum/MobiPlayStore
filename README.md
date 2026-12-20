@@ -1,121 +1,145 @@
-# 🎮 MobiPlayStore – Full-Stack Mobile Game Cards Web App
-💼 Personal Project | June 2025
+﻿# 🎮 MobiPlayStore – Mobile Game Cards Web Application
 
-**MobiPlayStore** is a full-stack bilingual web application (Arabic / English) for purchasing mobile game top-up cards.  
-The project is built using a modern and scalable architecture with a strong focus on performance, accessibility, and user experience.
+💼 **Practical Project | June 2025**
 
-The application includes user authentication, profile management, and a Redux-managed user-specific shopping cart. Advanced features include multi-theme support, Google Maps integration, a secure payment system, and a fully responsive modern UI.
+**MobiPlayStore** is a full-stack bilingual (Arabic / English) web application for browsing and purchasing mobile game top-up cards.
+
+The project provides a modern and responsive shopping experience, with a focus on usability, accessibility, and multilingual support. It includes user authentication, profile management, and a personalized shopping cart managed with Redux Toolkit.
+
+Additional features include product ratings and reviews, multiple appearance themes, Google Maps integration, and payment functionality.
 
 ---
 
 ## 🚀 Live Demo
 
-🌐 **[Live Demo](https://mobiplaystore-syr.web.app/)**
+🌐 **[View Live Demo](https://mobiplaystore-syr.web.app/)**
 
 ---
 
-## 🔧 Tech Stack
+## 🛠️ Tech Stack
 
-- ⚛️ React  
-- 🗂️ Redux Toolkit, React Context API  
-- 🔄 React Router  
-- 🎨 Bootstrap 5, CSS3  
-- 🔌 React Select  
-- 🌐 i18next (Arabic / English + RTL)  
-- 📝 Google Fonts (Inter, Cairo) with font toggle  
-- 💾 localStorage (language, font, theme persistence)  
-- ☁️ Firebase Hosting  
-- 🟢 Node.js, Express.js  
-- 📍 Google Maps API  
+- ⚛️ **React** – Building interactive user interfaces.
+- 🗂️ **Redux Toolkit** – Application state management and shopping cart functionality.
+- 🔄 **React Context API** – Managing global application settings.
+- 🧭 **React Router** – Client-side navigation and routing.
+- 🎨 **Bootstrap 5 & CSS3** – Responsive layouts and styling.
+- 🔌 **React Select** – Enhanced selection components.
+- 🌐 **i18next** – Arabic and English localization with RTL/LTR support.
+- 🔤 **Google Fonts (Inter & Cairo)** – Typography and font customization.
+- 💾 **localStorage** – Persisting user preferences and shopping cart data.
+- ☁️ **Firebase Hosting** – Application deployment.
+- 🟢 **Node.js & Express.js** – Backend technologies.
+- 📍 **Google Maps API** – Map integration.
 
 ---
 
 ## 🌟 Features
 
-- 🛒 User-specific shopping cart managed with Redux and localStorage persistence  
-- 🔑 User authentication and profile management  
-- ⭐ Product rating and review system  
-- 🌙 Advanced multi-theme support (Light, Dark, Reading, Colorblind-friendly modes)
-- 🌍 Bilingual support (Arabic / English) with full RTL handling  
-- 📱 Fully responsive design (mobile & desktop)  
-- 🔄 Smooth navigation using React Router  
-- ⚛️ State management via Redux Toolkit and React Context API  
-- 📍 Google Maps integration for location-based features  
-- 💳 Secure payment system  
+- 🛒 **Shopping Cart:** User-specific shopping cart managed with Redux Toolkit and localStorage persistence.
+- 🔑 **Authentication:** User registration, sign-in, and profile management.
+- ⭐ **Product Reviews:** Product rating and review functionality.
+- 🌙 **Multiple Themes:** Light, Dark, Reading, and Colorblind-friendly modes.
+- 🌍 **Multilingual Support:** Arabic and English with RTL/LTR layout handling.
+- 📱 **Responsive Design:** Optimized layouts for mobile and desktop devices.
+- 🔄 **Navigation:** Smooth client-side navigation using React Router.
+- ⚛️ **State Management:** Redux Toolkit and React Context API.
+- 📍 **Google Maps Integration:** Location-based functionality.
+- 💳 **Payment Functionality:** Integrated payment features.
+- ⚙️ **User Preferences:** Customizable language, font, and theme settings.
 
 ---
 
 ## 📸 Screenshots – Dark Mode
 
-| 🏠 Home |
-|----------|
-| ![Home Hero Section](screenshots/dark/home-HeroSection-page.png) <br> ![Home Features Section](screenshots/dark/home-FeaturesSection-page.png) |
+### 🏠 Home
 
-| 🖤 Footer |
-|-----------|
-| ![Footer](screenshots/dark/footer-page.png) |
+![Home Hero Section](screenshots/dark/home-HeroSection-page.png)
 
-| 🛍️ Products |
-|-------------|
-| ![Products](screenshots/dark/products-page.png) |
+![Home Features Section](screenshots/dark/home-FeaturesSection-page.png)
 
-| 🎁 Offers |
-|-----------|
-| ![Offers](screenshots/dark/offers-page.png) |
+### 🖤 Footer
 
-| 🌟 Product Details |
-|------------------|
-| ![Product Details 1](screenshots/dark/productDetails-page1.png) <br> ![Product Details 2](screenshots/dark/productDetails-page2.png) |
+![Footer](screenshots/dark/footer-page.png)
 
-| 🛒 Cart |
-|---------|
-| ![Cart](screenshots/dark/cart-page.png) |
+### 🛍️ Products
 
-| 💳 Checkout |
-|-------------|
-| ![Checkout](screenshots/dark/checkout-page.png) |
+![Products](screenshots/dark/products-page.png)
 
-| 📝 Contact Us |
-|------------|
-| ![Contact Us](screenshots/dark/contact-page.png) |
+### 🎁 Offers
 
-| ℹ️ About Us |
-|------------|
-| ![About Us](screenshots/dark/about-page.png) |
+![Offers](screenshots/dark/offers-page.png)
 
-| 🔑 Sign In / Login |
-|-------------------|
-| ![Sign In](screenshots/dark/signin-page.png) |
+### 🌟 Product Details
 
-| 🆕 Register / Create Account |
-|----------------------------|
-| ![Register](screenshots/dark/register-page.png) |
+![Product Details 1](screenshots/dark/productDetails-page1.png)
 
-| 🔄 Reset Password |
-|-----------------|
-| ![Reset Password](screenshots/dark/reset-password-page.png) |
+![Product Details 2](screenshots/dark/productDetails-page2.png)
 
-| 👤 Profile |
-|-----------|
-| ![Profile](screenshots/dark/profile-page.png) |
+### 🛒 Cart
 
-| ⚙️ Settings |
-|------------|
-| ![Settings](screenshots/dark/settings-page.png) |
+![Cart](screenshots/dark/cart-page.png)
 
+### 💳 Checkout
 
-## 📂 Repository
+![Checkout](screenshots/dark/checkout-page.png)
 
-Full source code and project files are available here:
+### 📝 Contact Us
 
-👉 [MobiPlayStore — GitHub Repository](https://github.com/mohammed-salloum/MobiPlayStore)
+![Contact Us](screenshots/dark/contact-page.png)
+
+### ℹ️ About Us
+
+![About Us](screenshots/dark/about-page.png)
+
+### 🔑 Sign In
+
+![Sign In](screenshots/dark/signin-page.png)
+
+### 🆕 Register
+
+![Register](screenshots/dark/register-page.png)
+
+### 🔄 Reset Password
+
+![Reset Password](screenshots/dark/reset-password-page.png)
+
+### 👤 Profile
+
+![Profile](screenshots/dark/profile-page.png)
+
+### ⚙️ Settings
+
+![Settings](screenshots/dark/settings-page.png)
 
 ---
 
-## 👨‍💻 Author
+## 📂 Repository
 
-**Mohammed Salloum**  
-Front-End React Developer  
+The complete source code and project files are available on GitHub:
 
-📧 Email: mohammed.e.salloum@gmail.com  
-🔗 LinkedIn: https://linkedin.com/in/mohammed-salloum-dev
+👉 **[MobiPlayStore – GitHub Repository](https://github.com/mohammed-salloum/MobiPlayStore)**
+
+---
+
+## 👨‍💻 About Me
+
+I'm **Mohammed Salloum**, a Frontend Developer interested in building modern, responsive, and accessible web applications.
+
+My primary technologies include React, TypeScript, and JavaScript. I enjoy developing interactive user interfaces, implementing multilingual experiences, integrating APIs, and improving application usability.
+
+I'm continuously developing my technical skills and looking forward to contributing to a professional development team.
+
+---
+
+## 📬 Contact
+
+- **Portfolio:** [mohammedsalloum.web.app](https://mohammedsalloum.web.app/)
+- **GitHub:** [mohammed-salloum](https://github.com/mohammed-salloum)
+- **LinkedIn:** [mohammed-salloum-dev](https://www.linkedin.com/in/mohammed-salloum-dev/)
+- **Email:** [mohammed.e.salloum@gmail.com](mailto:mohammed.e.salloum@gmail.com)
+
+---
+
+## 📄 License
+
+This is a personal portfolio project. All rights reserved.
